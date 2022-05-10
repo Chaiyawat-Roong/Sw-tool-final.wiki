@@ -32,5 +32,5 @@
 * Coding - Express
 
 ### Database
-* Mysql
+* My sql
 ใช้ AWS RDS cloud database
