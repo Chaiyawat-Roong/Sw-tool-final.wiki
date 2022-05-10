@@ -1,6 +1,18 @@
 # Flow ค้นหาหลักสูตร ปริญญาตรี
 
+### ขั้นตอนการรันโปรเจค
+#### Frontend
+```
+npm install
+npm run serve
+```
+#### Backend
+```
+npm install
+npm run dev
+```
 
+### Topics
 * [**User Flow**](#User-Flow)
 * [**UI Flow**](#UI-Flow)
 * [**Acceptance Test**](#Acceptance-Test)
