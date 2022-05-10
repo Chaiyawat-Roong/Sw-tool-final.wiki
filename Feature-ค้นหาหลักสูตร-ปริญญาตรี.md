@@ -17,6 +17,9 @@ Project Management Tools สำหรับลิสต์ Task และวา�
 
 ## UI Flow
 
+<div align='center'><img src='https://github.com/Chaiyawat-Roong/Sw-tool-final/blob/master/image/UI-1.png' width='100%'></img></div><br>
+
+
 * เมื่อผู้ใช้เข้ามายังหน้า ค้นหา จะพบกับ Dropdown ต่างๆ เพื่อใช้ในการ filter ตามหัวข้อนั้นๆ
 * เมื่อใช้ทำการเลือกเมนู Dropdown จะมี card ข้อมูลหลักสูตรขึ้นมาให้ตามที่ผู้ใช้เลือก filter
 
