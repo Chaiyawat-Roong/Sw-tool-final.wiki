@@ -23,9 +23,14 @@
 ## Technical
 
 ### Frontend
+* UI Design
 * Coding - Vue.js
+* Testing - Unit Testing & Component Testing
+* Deployment - Docker
 
 ### Backend
 * Coding - Express
 
-[**Back to top**](#Flow-ผู้ว่าจ้าง-Hire-หรือ-Reject-การสมัครงาน)
+### Database
+* Mysql
+ใช้ AWS RDS cloud database
