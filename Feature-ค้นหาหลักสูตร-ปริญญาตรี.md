@@ -29,13 +29,16 @@ Project Management Tools สำหรับลิสต์ Task และวา�
 > [**https://docs.google.com/spreadsheets/d/1ur5kk0CXAwGg5ruxV1QF6YgqIwgnIxD6RN5Gl9r2mFg/edit?usp=sharing**](https://docs.google.com/spreadsheets/d/1ur5kk0CXAwGg5ruxV1QF6YgqIwgnIxD6RN5Gl9r2mFg/edit?usp=sharing)
 
 ## การทดสอบในแต่ละ level
+ทดสอบทั้งในฝั่งของ Frontend และ Backend
 ### Unit Testing
 * ใช้ Jest ในการทดสอบ
 * ทดสอบแต่ละส่วนเป็นอิสระต่อกัน ว่าส่วนนั้นสามารถทำงานได้ถูกต้องหรือไม่
 ### Component Testing
 * ใช้ Cypress ในการทดสอบ
 * ทดสอบการทำงานร่วมกันของแต่ละส่วน
-
+### End to End Testing
+* ใช้ Cypress ในการทดสอบ
+* ทดสอบทั้ง Flow การทำงานของทั้งระบบ โดยอ้างอิงความสามารถตาม Acceptance Test
 ## Technical
 
 ### Frontend
